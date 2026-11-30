@@ -1,0 +1,55 @@
+name: Feature Request & Experience Feedback
+description: Suggest a new capability, workflow improvement, or share UX feedback for Comita.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We'd love to hear your ideas and feedback! Both **English** and **Chinese (中文)** are welcome.
+        - Visit [comita.im](https://comita.im) for product info and [comita.im/telemetry](https://comita.im/telemetry) for privacy details.
+        - For private inquiries, reach us at **hi@comita.im**.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of Comita does this relate to?
+      options:
+        - Multi-agent coordination & workflow
+        - Desktop / Web UI & UX
+        - CLI, installation & upgrades
+        - Local coding agent integration (Claude Code / Codex / Antigravity / OpenCode / Pi)
+        - Performance & stability
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Friction
+      description: What workflow gap, limitation, or friction are you running into today?
+      placeholder: "When I try to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested Improvement
+      description: How would you like Comita to behave?
+      placeholder: "It would help if Comita could..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context (Optional)
+      description: |
+        Share screenshots, examples, or an optional offline diagnostic bundle exported via **Feedback → Export Offline (.json)**.
+        **Important:** Please review any exported `.json` file or screenshot before posting publicly to make sure no sensitive information is included.
+      placeholder: "Optional mockups, references, or extra context..."
+    validations:
+      required: false

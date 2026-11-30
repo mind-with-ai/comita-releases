@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Comita Official Website
+    url: https://comita.im
+    about: Product overview, downloads, and documentation.
+  - name: Privacy & Telemetry Disclosure
+    url: https://comita.im/telemetry
+    about: Full field-level telemetry disclosure, redaction policy, and opt-out instructions.
+  - name: Community Discussions & Q&A
+    url: https://github.com/nyankosama/comita-releases/discussions
+    about: Ask questions, share workflows, or discuss ideas with other Comita users.

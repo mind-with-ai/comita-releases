@@ -1,0 +1,74 @@
+name: Bug Report
+description: Report a bug, crash, installation problem, or unexpected behavior in Comita.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Both **English** and **Chinese (中文)** are welcome.
+        - Please check [comita.im/telemetry](https://comita.im/telemetry) for privacy & diagnostic details.
+        - **Never post API keys, tokens, private source code, or personal secrets in public issues.** For private or security-sensitive reports, email **hi@comita.im**.
+
+  - type: input
+    id: version
+    attributes:
+      label: Comita Version & Distribution
+      description: e.g. `0.5.0 (Desktop .app)` or output of `comita --version`
+      placeholder: "0.5.0 (Desktop .app)"
+    validations:
+      required: true
+
+  - type: input
+    id: macos
+    attributes:
+      label: macOS Version & Apple Silicon Chip
+      description: e.g. `macOS 15.2 · Apple M3 Pro` (Comita requires macOS 13+ on Apple Silicon)
+      placeholder: "macOS 15.2 · Apple M3 Pro"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agents
+    attributes:
+      label: Local Coding Agents Involved
+      description: Select any local coding agent(s) installed and active when this occurred.
+      options:
+        - label: Claude Code
+        - label: Codex
+        - label: Antigravity
+        - label: OpenCode
+        - label: Pi
+        - label: None / Not agent-specific
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior and what you expected instead.
+      placeholder: "Describe what went wrong..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal steps to reproduce the issue.
+      placeholder: |
+        1. Open Comita in ...
+        2. Run / click ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional Redacted Diagnostic Bundle (.json) & Screenshots
+      description: |
+        To help us diagnose faster, you can export a redacted offline bundle in Comita via **Feedback → Export Offline (.json)** (or `⌘K` → `Send Contextual Feedback` → `Export Offline (.json)`) and drag-and-drop the `.json` file here.
+        **Important:** Although common secrets and paths are redacted automatically, please open and inspect the exported `.json` file before uploading to confirm it contains no sensitive or private information.
+      placeholder: "Drag and drop an inspected .json diagnostic bundle or screenshots here, or paste relevant error messages..."
+    validations:
+      required: false

@@ -1,0 +1,67 @@
+Comita Software License Terms
+Free for Personal and Commercial Use (Proprietary, Closed-Source Software)
+
+Copyright (c) 2026 Comita (LiangRui He). All rights reserved.
+
+1. Proprietary Status
+Comita ("the Software"), including the Comita macOS desktop application,
+the `comita` command-line binary, bundled web assets, installers, and
+accompanying documentation distributed through official Comita channels,
+is proprietary, closed-source software owned by Comita (LiangRui He)
+("Licensor"). The Software is NOT open-source software and is not governed
+by the MIT, Apache, GPL, BSD, or any other open-source license.
+
+2. Grant of License (Free Personal and Commercial Use)
+Subject to your compliance with these terms, Licensor grants you a
+worldwide, royalty-free, non-exclusive, non-transferable, revocable
+license to download, install, and run official unmodified binary
+distributions of the Software on macOS devices you own or control, for
+both personal and commercial purposes.
+
+3. Restrictions
+Except to the extent expressly permitted by applicable mandatory law, you
+may not:
+  (a) reverse engineer, decompile, disassemble, or otherwise attempt to
+      derive the source code of the Software;
+  (b) modify, adapt, translate, or create derivative works based on the
+      Software;
+  (c) redistribute, sell, rent, lease, sublicense, host, or repackage the
+      Software or its installers as your own product or through unofficial
+      mirrors without prior written consent from Licensor;
+  (d) remove, obscure, or alter any copyright, trademark, notarization, or
+      proprietary notices included in or with the Software; or
+  (e) use the Comita name, logo, or trademarks to imply endorsement or
+      affiliation without prior written permission.
+
+4. Third-Party Coding Agents and Services
+Comita orchestrates third-party local coding agents and developer tools
+(such as Claude Code, Codex, Antigravity, OpenCode, and Pi) that you
+install and authenticate independently on your machine. Your use of any
+third-party agent, model provider, or subscription is governed solely by
+that third party's own terms and privacy policies.
+
+5. Public Distribution Repository & Feedback
+This repository (`nyankosama/comita-releases`) hosts official release
+artifacts, changelogs, and issue tracking only. If you voluntarily submit
+bug reports, feature suggestions, or other feedback through GitHub Issues,
+Discussions, or email, you grant Licensor a perpetual, royalty-free right
+to use and incorporate that feedback to improve the Software without
+obligation or compensation.
+
+6. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+NON-INFRINGEMENT.
+
+7. Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL
+LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
+EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, CODE, PROFITS, OR
+REVENUE ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF OR INABILITY TO
+USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+8. Contact
+For licensing inquiries or written permissions, contact:
+  Email:   hi@comita.im
+  Website: https://comita.im
