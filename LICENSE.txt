@@ -41,7 +41,7 @@ third-party agent, model provider, or subscription is governed solely by
 that third party's own terms and privacy policies.
 
 5. Public Distribution Repository & Feedback
-This repository (`nyankosama/comita-releases`) hosts official release
+This repository (`mind-with-ai/comita-releases`) hosts official release
 artifacts, changelogs, and issue tracking only. If you voluntarily submit
 bug reports, feature suggestions, or other feedback through GitHub Issues,
 Discussions, or email, you grant Licensor a perpetual, royalty-free right

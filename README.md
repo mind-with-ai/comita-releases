@@ -5,7 +5,7 @@
 Comita is a local-first multi-agent studio for macOS. It coordinates the local coding agents and subscriptions you already trust—including **Claude Code**, **Codex**, **Antigravity**, **OpenCode**, and **Pi**—inside isolated Git worktrees with zero compute markup.
 
 - **Official Website**: [comita.im](https://comita.im)
-- **Releases & Changelog**: [GitHub Releases](https://github.com/nyankosama/comita-releases/releases) · [comita.im/releases](https://comita.im/releases)
+- **Releases & Changelog**: [GitHub Releases](https://github.com/mind-with-ai/comita-releases/releases) · [comita.im/changelog](https://comita.im/changelog)
 - **Privacy & Telemetry Disclosure**: [comita.im/telemetry](https://comita.im/telemetry)
 
 ---
@@ -27,7 +27,7 @@ Before installing Comita, make sure your Mac meets both requirements below:
 
 ### Option 1: macOS Desktop App (`.dmg`, Recommended)
 
-1. Download the latest signed & Apple-notarized `.dmg` from [comita.im/download](https://comita.im/download) or [GitHub Releases](https://github.com/nyankosama/comita-releases/releases/latest).
+1. Download the latest signed & Apple-notarized `.dmg` from [comita.im/download](https://comita.im/download) or [GitHub Releases](https://github.com/mind-with-ai/comita-releases/releases/latest).
 2. Open the downloaded `Comita-*.dmg` and drag **Comita.app** into `/Applications`.
 3. Launch **Comita** from `/Applications` or Spotlight.
 
@@ -36,7 +36,7 @@ Before installing Comita, make sure your Mac meets both requirements below:
 Install the single-binary `comita` CLI (with embedded local web studio and automatic SHA-256 verification):
 
 ```sh
-curl -fsSL https://github.com/nyankosama/comita-releases/releases/latest/download/install.sh | sh
+curl -fsSL https://github.com/mind-with-ai/comita-releases/releases/latest/download/install.sh | sh
 ```
 
 By default, this installs `comita` to `~/.local/bin/comita` (override with `COMITA_INSTALL_DIR`). If `~/.local/bin` is not yet in your `PATH`, add it to `~/.zshrc`:
@@ -80,9 +80,9 @@ Comita runs locally on your Mac and **never** collects or uploads your source co
 
 ## Feedback & Support
 
-- **Bug reports & feature requests**: Open an [Issue](https://github.com/nyankosama/comita-releases/issues/new/choose) (English or Chinese welcome).
+- **Bug reports & feature requests**: Open an [Issue](https://github.com/mind-with-ai/comita-releases/issues/new/choose) (English or Chinese welcome).
   - For bugs, you may optionally attach a redacted offline diagnostic bundle exported in-app via **Feedback → Export Offline (.json)**—please review the `.json` file before posting publicly to verify it contains no sensitive information.
-- **Workflows, tips & general Q&A**: Join [GitHub Discussions](https://github.com/nyankosama/comita-releases/discussions).
+- **Workflows, tips & general Q&A**: Join [GitHub Discussions](https://github.com/mind-with-ai/comita-releases/discussions).
 - **Direct contact & private inquiries**: [hi@comita.im](mailto:hi@comita.im)
 
 ---
